@@ -1,0 +1,26 @@
+check_name,severity,result,treatment
+duplicate requirement intervals,critical,0,Stop if nonzero.
+duplicate summary intervals,critical,0,Stop if nonzero.
+"invalid requirement date, time or volume",critical,0,Every interval must be 30 minutes.
+invalid bid values or status,critical,0,Stop if nonzero.
+summary rows without a requirement,critical,0,Stop if nonzero.
+bids without a requirement,critical,0,Stop if nonzero.
+bid dates or local times disagree with requirement,critical,0,Stop if nonzero.
+"summary dates, times or required volumes disagree",critical,0,Stop if nonzero.
+awarded bid volume differs from summary,critical,0,Stop if difference exceeds 0.001 MWh.
+awarded bid cost differs from summary,critical,0,Allow up to GBP 0.011 for published rounding.
+only one of two settlement fields missing,critical,0,Stop if nonzero.
+duplicate bid identifiers,critical,0,Stop if nonzero.
+bid or summary type differs across bid and summary,critical,0,Stop if nonzero.
+requirement dates written with hyphens,warning,186,Parsed as day-month-year; retained.
+exact duplicate bid copies retained,warning,4,Retained: the publisher provides no unique bid identifier. Sensitivity table shows the effect of removing them.
+requirements without a summary,warning,2,Kept in the warehouse; excluded from procurement and settlement KPI denominators; not treated as zero.
+bids on requirements without a summary,warning,30,Excluded from live KPI fact tables together with the parent interval.
+test classification differs between requirement and summary,warning,6,Exclude the interval if either source marks it as Test.
+test intervals excluded,info,12,Excluded from all live KPIs.
+test bids excluded,info,265,Excluded from all live KPIs.
+live intervals with no published bids,info,365,Retained as intervals with no published bidding response.
+live procured intervals with unpublished settlement,warning,958,Excluded from delivery ratios; tracked separately by value and month.
+live procured intervals with negative settlement volume,warning,44,Retained as published; flagged for settlement review.
+live procured intervals settling above procured volume,info,173,Retained; over-delivery does not reduce the gross shortfall measure.
+archive bids whose regional breakdown differs,warning,422,"Use the main bid volume, which reconciles to accepted totals; do not use archive regional columns for KPIs."

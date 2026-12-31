@@ -1,0 +1,13 @@
+priority,direction,event_tag,time_band,intervals,no_bid_intervals,no_award_intervals,single_provider_intervals,procured_mwh,offered_mwh,avg_bidding_providers,no_award_pct,proposed_action
+1,Upwards,System,16:00-19:59,132,23,108,50,5.600000,22.400000,1.500000,81.818182,"Review unawarded bids, prices and zonal eligibility"
+2,Upwards,System,11:00-15:59,154,6,94,50,136.600000,408.350000,1.818182,61.038961,"Review unawarded bids, prices and zonal eligibility"
+3,Upwards,System,20:00 onwards,86,14,64,25,4.050000,164.800000,1.534884,74.418605,"Review unawarded bids, prices and zonal eligibility"
+4,Downwards,Energy,16:00-19:59,504,6,23,11,10198.850000,11984.550000,5.490079,4.563492,Monitor participation and delivery
+5,Downwards,Energy,20:00 onwards,228,6,15,8,1549.250000,1846.300000,4.438596,6.578947,Monitor participation and delivery
+6,Upwards,Energy,16:00-19:59,8,2,6,6,0.100000,0.550000,0.750000,75.000000,Recruit providers for this direction and time
+7,Upwards,Energy,11:00-15:59,14,0,4,6,1.550000,4.350000,1.571429,28.571429,Monitor participation and delivery
+8,Upwards,Energy,20:00 onwards,6,2,4,4,0.100000,0.250000,0.666667,66.666667,Recruit providers for this direction and time
+9,Downwards,Energy,11:00-15:59,12,0,2,0,334.650000,340.750000,4.916667,16.666667,Monitor participation and delivery
+10,Downwards,System,11:00-15:59,42,0,0,10,116.650000,144.950000,1.904762,0.000000,Monitor participation and delivery
+11,Downwards,System,16:00-19:59,54,0,0,0,394.050000,418.050000,3.555556,0.000000,Monitor participation and delivery
+12,Downwards,System,20:00 onwards,20,0,0,0,41.600000,41.600000,2.550000,0.000000,Monitor participation and delivery

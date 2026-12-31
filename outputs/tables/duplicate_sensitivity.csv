@@ -1,0 +1,3 @@
+scenario,bids,offered_mwh,awarded_mwh,awarded_cost_gbp
+Retained published rows,38529,62516.350000,39013.550000,7773880.288630
+Removed exact duplicate copies,38525,62509.850000,39013.550000,7773880.288630

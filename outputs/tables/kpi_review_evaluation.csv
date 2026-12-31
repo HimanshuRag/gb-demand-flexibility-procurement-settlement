@@ -1,0 +1,13 @@
+strategy,review_capacity,reviewed_intervals,captured_shortfall_mwh,captured_shortfall_pct,reviewed_procured_mwh
+Largest awarded cost,25,25,371.215000,8.522207,1936.750000
+Largest gross shortfall,25,25,854.575000,19.618996,1089.250000
+Largest procured volume,25,25,404.680000,9.290484,1959.550000
+Lowest delivery ratio,25,25,244.565000,5.614627,244.200000
+Largest awarded cost,50,50,938.550000,21.546860,3561.550000
+Largest gross shortfall,50,50,1432.495000,32.886655,1835.300000
+Largest procured volume,50,50,916.410000,21.038579,3569.650000
+Lowest delivery ratio,50,50,649.280000,14.905914,650.400000
+Largest awarded cost,100,100,1764.830000,40.516271,5056.400000
+Largest gross shortfall,100,100,2394.515000,54.972330,3309.100000
+Largest procured volume,100,100,1900.505000,43.631044,5110.350000
+Lowest delivery ratio,100,100,1761.885000,40.448660,1869.500000

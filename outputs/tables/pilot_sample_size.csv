@@ -1,0 +1,4 @@
+minimum_detectable_effect_pp,observed_days,mean_daily_delivery_pct,sd_daily_delivery_pp,days_per_arm,weeks_at_four_event_days_per_week
+5,84,45.955445,34.457225,746,373
+10,84,45.955445,34.457225,187,94
+15,84,45.955445,34.457225,83,42
